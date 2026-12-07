@@ -1,0 +1,207 @@
+{
+  "sender": "0x2ecF84da53B0E2DA8A26fd06C67ccc24213d5348",
+  "startedAt": "2026-12-07T14:30:17.969Z",
+  "steps": [
+    {
+      "label": "VALID: sponsored self-call via FaucetSponsor",
+      "tx": {
+        "chainId": "688689",
+        "nonce": "0",
+        "maxPriorityFeePerGas": "0",
+        "maxFeePerGas": "2000000000",
+        "gasLimit": "200000",
+        "to": "0x2ecF84da53B0E2DA8A26fd06C67ccc24213d5348",
+        "value": "0",
+        "data": "0x",
+        "accessList": [],
+        "payer": "0x0873E89858D3B08da1B7Bd63a8846a12FfdB1356",
+        "payerData": "0x"
+      },
+      "simulation": {
+        "approved": true,
+        "raw": "0x0000000000000000000000000000000000000000000000000000000000000001"
+      },
+      "before": {
+        "address": "0x2ecF84da53B0E2DA8A26fd06C67ccc24213d5348",
+        "balance": "10000000000000000",
+        "nonce": 0,
+        "hasCode": false
+      },
+      "vaultBefore": {
+        "payer": "0x0873E89858D3B08da1B7Bd63a8846a12FfdB1356",
+        "locked": "999998464237000000000",
+        "maxGasPrice": "20000000000",
+        "pendingWithdrawal": "0"
+      },
+      "broadcast": {
+        "hash": "0xa4f6824227c7f1ed8c4ee33f81a453ce915ca31c7c7a01f2d05853d2a0e2bea7"
+      },
+      "receipt": {
+        "blockHash": "0xfe936c44f4358ba2d8ff1b5eca7cf3cc5fd3b174d062ceb6cf1400b4ee8f192f",
+        "blockNumber": "0x208c983",
+        "contractAddress": null,
+        "cumulativeGasUsed": "0xe56a",
+        "effectiveGasPrice": "0x3b9aca00",
+        "from": "0x2ecf84da53b0e2da8a26fd06c67ccc24213d5348",
+        "gasUsed": "0xe56a",
+        "logs": [
+          {
+            "address": "0x0873e89858d3b08da1b7bd63a8846a12ffdb1356",
+            "blockHash": "0xfe936c44f4358ba2d8ff1b5eca7cf3cc5fd3b174d062ceb6cf1400b4ee8f192f",
+            "blockNumber": "0x208c983",
+            "blockTimestamp": "0x6b16c2fd",
+            "data": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000b5e620f480000000000000000000000000000000000000000000000000000022d10c4ecc8000",
+            "logIndex": "0x0",
+            "removed": false,
+            "topics": [
+              "0x7aeb3a6fc5527c1e9210b99d13a68b8456610b8d2d24aa64cf8ae060a911f372",
+              "0x0000000000000000000000002ecf84da53b0e2da8a26fd06c67ccc24213d5348",
+              "0x000000000000000000000000000000000000000000000000000000000000513a"
+            ],
+            "transactionHash": "0xa4f6824227c7f1ed8c4ee33f81a453ce915ca31c7c7a01f2d05853d2a0e2bea7",
+            "transactionIndex": "0x0"
+          }
+        ],
+        "logsBloom": "0x80200000000000000000080000000000000000000000000000000000000000000000000000200000000001000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000004000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000800000000001000000100000000000000000000000000000000000004000000000000000400000000000000000000000000000000000000000000000000000000400000000000000000000",
+        "payer": "0x0873e89858d3b08da1b7bd63a8846a12ffdb1356",
+        "status": "0x1",
+        "to": "0x2ecf84da53b0e2da8a26fd06c67ccc24213d5348",
+        "transactionHash": "0xa4f6824227c7f1ed8c4ee33f81a453ce915ca31c7c7a01f2d05853d2a0e2bea7",
+        "transactionIndex": "0x0",
+        "type": "0x53"
+      },
+      "txBody": {
+        "accessList": [],
+        "blockHash": "0xfe936c44f4358ba2d8ff1b5eca7cf3cc5fd3b174d062ceb6cf1400b4ee8f192f",
+        "blockNumber": "0x208c983",
+        "blockTimestamp": "0x6b16c2fd",
+        "chainId": "0xa8231",
+        "from": "0x2ecf84da53b0e2da8a26fd06c67ccc24213d5348",
+        "gas": "0x30d40",
+        "gasPrice": "0x3b9aca00",
+        "hash": "0xa4f6824227c7f1ed8c4ee33f81a453ce915ca31c7c7a01f2d05853d2a0e2bea7",
+        "input": "0x",
+        "maxFeePerGas": "0x77359400",
+        "maxPriorityFeePerGas": "0x0",
+        "nonce": "0x0",
+        "payer": "0x0873e89858d3b08da1b7bd63a8846a12ffdb1356",
+        "payerData": "0x",
+        "r": "0x819e4904d1aad9b7bff7a85e72953b373b9cff1327cc622b9c1e02de2b13a4ac",
+        "s": "0x784264850382d8a526778b391be877a36dbbf37746ffa93623f62aca2238dbe3",
+        "to": "0x2ecf84da53b0e2da8a26fd06c67ccc24213d5348",
+        "transactionIndex": "0x0",
+        "type": "0x53",
+        "v": "0x0",
+        "value": "0x0"
+      },
+      "after": {
+        "address": "0x2ecF84da53B0E2DA8A26fd06C67ccc24213d5348",
+        "balance": "10000000000000000",
+        "nonce": 1,
+        "hasCode": false
+      },
+      "vaultAfter": {
+        "payer": "0x0873E89858D3B08da1B7Bd63a8846a12FfdB1356",
+        "locked": "999998405507000000000",
+        "maxGasPrice": "20000000000",
+        "pendingWithdrawal": "0"
+      }
+    },
+    {
+      "label": "REJECTED (expected): TargetedSponsor does not authorize this sender/target",
+      "tx": {
+        "chainId": "688689",
+        "nonce": "1",
+        "maxPriorityFeePerGas": "0",
+        "maxFeePerGas": "2000000000",
+        "gasLimit": "200000",
+        "to": "0x2ecF84da53B0E2DA8A26fd06C67ccc24213d5348",
+        "value": "0",
+        "data": "0x",
+        "accessList": [],
+        "payer": "0x78e4F60a08118F57b63f063bAC296cC38a4adA66",
+        "payerData": "0x"
+      },
+      "simulation": {
+        "approved": false,
+        "raw": "0x0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "before": {
+        "address": "0x2ecF84da53B0E2DA8A26fd06C67ccc24213d5348",
+        "balance": "10000000000000000",
+        "nonce": 1,
+        "hasCode": false
+      },
+      "vaultBefore": {
+        "payer": "0x78e4F60a08118F57b63f063bAC296cC38a4adA66",
+        "locked": "999999963950000000000",
+        "maxGasPrice": "20000000000",
+        "pendingWithdrawal": "0"
+      },
+      "broadcast": {
+        "hash": "0xc457757c281724f4955d57fdd476c7808fee0b858ea9890d678f34672526e09d"
+      },
+      "receipt": {
+        "blockHash": "0x217c0f4ae007890ffec64a05f4f2534a7f5061b2ee16a0175c9dc1be98e34382",
+        "blockNumber": "0x208c98f",
+        "contractAddress": null,
+        "cumulativeGasUsed": "0x8164",
+        "effectiveGasPrice": "0x3b9aca00",
+        "from": "0x2ecf84da53b0e2da8a26fd06c67ccc24213d5348",
+        "gasUsed": "0x8164",
+        "logs": [],
+        "logsBloom": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "payer": "0x78e4f60a08118f57b63f063bac296cc38a4ada66",
+        "status": "0x0",
+        "to": "0x2ecf84da53b0e2da8a26fd06c67ccc24213d5348",
+        "transactionHash": "0xc457757c281724f4955d57fdd476c7808fee0b858ea9890d678f34672526e09d",
+        "transactionIndex": "0x0",
+        "type": "0x53"
+      },
+      "txBody": {
+        "accessList": [],
+        "blockHash": "0x217c0f4ae007890ffec64a05f4f2534a7f5061b2ee16a0175c9dc1be98e34382",
+        "blockNumber": "0x208c98f",
+        "blockTimestamp": "0x6b16c309",
+        "chainId": "0xa8231",
+        "from": "0x2ecf84da53b0e2da8a26fd06c67ccc24213d5348",
+        "gas": "0x30d40",
+        "gasPrice": "0x3b9aca00",
+        "hash": "0xc457757c281724f4955d57fdd476c7808fee0b858ea9890d678f34672526e09d",
+        "input": "0x",
+        "maxFeePerGas": "0x77359400",
+        "maxPriorityFeePerGas": "0x0",
+        "nonce": "0x1",
+        "payer": "0x78e4f60a08118f57b63f063bac296cc38a4ada66",
+        "payerData": "0x",
+        "r": "0x79179e506dea4e8f06a107e9124f165f387c854ed7cc1543930069231f3e9442",
+        "s": "0x284bc1cfbfaad794f27cf824be30887b82acb0cbc8803ebe50bcb3e85f48b2c6",
+        "to": "0x2ecf84da53b0e2da8a26fd06c67ccc24213d5348",
+        "transactionIndex": "0x0",
+        "type": "0x53",
+        "v": "0x1",
+        "value": "0x0"
+      },
+      "after": {
+        "address": "0x2ecF84da53B0E2DA8A26fd06C67ccc24213d5348",
+        "balance": "9966876000000000",
+        "nonce": 2,
+        "hasCode": false
+      },
+      "vaultAfter": {
+        "payer": "0x78e4F60a08118F57b63f063bAC296cC38a4adA66",
+        "locked": "999999963950000000000",
+        "maxGasPrice": "20000000000",
+        "pendingWithdrawal": "0"
+      }
+    }
+  ],
+  "activation": {
+    "address": "0x2ecF84da53B0E2DA8A26fd06C67ccc24213d5348",
+    "balance": "10000000000000000",
+    "nonce": 0,
+    "hasCode": false,
+    "activated": true
+  },
+  "rejectionReason": "TargetedSponsor does not authorize this sender/target"
+}
