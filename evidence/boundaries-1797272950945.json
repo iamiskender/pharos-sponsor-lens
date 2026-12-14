@@ -1,0 +1,167 @@
+{
+  "meta": {
+    "generatedAt": "2026-12-14T18:29:10.629Z",
+    "rpcHost": "atlantic.dplabs-internal.com",
+    "chainId": 688689,
+    "sponsor": "0xfa219F1493D5ee63cEbC266327E40F0A299D431B"
+  },
+  "allPass": true,
+  "results": [
+    {
+      "id": "B1",
+      "label": "Identity spoof: C sends with payerData naming A, C has no budget",
+      "hash": "0x522200cb66fddaf73d47880a539c928be4ee025075fe9e8e210bff88a54bf855",
+      "explorer": "https://atlantic.pharosscan.xyz/tx/0x522200cb66fddaf73d47880a539c928be4ee025075fe9e8e210bff88a54bf855",
+      "type": "0x53",
+      "block": 34645352,
+      "sender": "0x75778C1ECAe9d6fBE6EE5708Fb9ED8606FF1f862",
+      "status": "failed",
+      "verdict": "REJECTED_SENDER_PAID",
+      "expectVerdict": "REJECTED_SENDER_PAID",
+      "gasUsed": "29120",
+      "effectiveGasPrice": "1000000000",
+      "fee": "29120000000000",
+      "gasLimit": "150000",
+      "maxFeePerGas": "10000000000",
+      "reserve": "1500000000000000",
+      "senderBalanceBefore": "19979000000000000",
+      "senderBalanceAfter": "19949880000000000",
+      "senderDelta": "-29120000000000",
+      "quotaBefore": "0",
+      "quotaAfter": "0",
+      "quotaDelta": "0",
+      "watched": [
+        {
+          "name": "A (named in payerData)",
+          "address": "0x815db2CB448211d020FFBBdca22deD22354fF2C5",
+          "before": "20000000000000000",
+          "after": "20000000000000000",
+          "unchanged": true
+        }
+      ],
+      "checks": [
+        {
+          "name": "verdict is REJECTED_SENDER_PAID",
+          "ok": true
+        },
+        {
+          "name": "sponsor quota not charged",
+          "ok": true
+        },
+        {
+          "name": "quota of A (named in payerData) unchanged",
+          "ok": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "B2",
+      "label": "Call tampering: A adds value=1 to the approved call",
+      "hash": "0x7f7c8b9af452538d10fe8c799f8bc89f3245fd926742a8ce61db3cf40ee45e2c",
+      "explorer": "https://atlantic.pharosscan.xyz/tx/0x7f7c8b9af452538d10fe8c799f8bc89f3245fd926742a8ce61db3cf40ee45e2c",
+      "type": "0x53",
+      "block": 34645365,
+      "sender": "0x815db2CB448211d020FFBBdca22deD22354fF2C5",
+      "status": "failed",
+      "verdict": "REJECTED_SENDER_PAID",
+      "expectVerdict": "REJECTED_SENDER_PAID",
+      "gasUsed": "27399",
+      "effectiveGasPrice": "1000000000",
+      "fee": "27399000000000",
+      "gasLimit": "150000",
+      "maxFeePerGas": "10000000000",
+      "reserve": "1500000000000000",
+      "senderBalanceBefore": "19979000000000000",
+      "senderBalanceAfter": "19951601000000000",
+      "senderDelta": "-27399000000000",
+      "quotaBefore": "20000000000000000",
+      "quotaAfter": "20000000000000000",
+      "quotaDelta": "0",
+      "watched": [],
+      "checks": [
+        {
+          "name": "verdict is REJECTED_SENDER_PAID",
+          "ok": true
+        },
+        {
+          "name": "sponsor quota not charged",
+          "ok": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "B3",
+      "label": "App revert: A approved call run(0) reverts inside ReferenceApp",
+      "hash": "0xc075dda14c6437343f1cb8de770275b967878c83e39516710de9e356ec3a101f",
+      "explorer": "https://atlantic.pharosscan.xyz/tx/0xc075dda14c6437343f1cb8de770275b967878c83e39516710de9e356ec3a101f",
+      "type": "0x53",
+      "block": 34645498,
+      "sender": "0x815db2CB448211d020FFBBdca22deD22354fF2C5",
+      "status": "failed",
+      "verdict": "SPONSORED_APP_REVERT",
+      "expectVerdict": "SPONSORED_APP_REVERT",
+      "gasUsed": "34233",
+      "effectiveGasPrice": "1000000000",
+      "fee": "34233000000000",
+      "gasLimit": "150000",
+      "maxFeePerGas": "10000000000",
+      "reserve": "1500000000000000",
+      "senderBalanceBefore": "19951601000000000",
+      "senderBalanceAfter": "19951601000000000",
+      "senderDelta": "0",
+      "quotaBefore": "20000000000000000",
+      "quotaAfter": "18500000000000000",
+      "quotaDelta": "1500000000000000",
+      "watched": [],
+      "checks": [
+        {
+          "name": "verdict is SPONSORED_APP_REVERT",
+          "ok": true
+        },
+        {
+          "name": "quota charged exactly gasLimit x maxFeePerGas",
+          "ok": true
+        }
+      ],
+      "pass": true
+    },
+    {
+      "id": "CONTROL",
+      "label": "Control: B approved call run(1) succeeds",
+      "hash": "0x1213a861d021df5506b8eb891dd82a9a82d1daaa300e1d1adcafb89ab1ca19ac",
+      "explorer": "https://atlantic.pharosscan.xyz/tx/0x1213a861d021df5506b8eb891dd82a9a82d1daaa300e1d1adcafb89ab1ca19ac",
+      "type": "0x53",
+      "block": 34645384,
+      "sender": "0x84AD64bf4d1fEc3614381844D029270037CCe47E",
+      "status": "success",
+      "verdict": "SPONSORED_SUCCESS",
+      "expectVerdict": "SPONSORED_SUCCESS",
+      "gasUsed": "34266",
+      "effectiveGasPrice": "1000000000",
+      "fee": "34266000000000",
+      "gasLimit": "53477",
+      "maxFeePerGas": "10000000000",
+      "reserve": "534770000000000",
+      "senderBalanceBefore": "19979000000000000",
+      "senderBalanceAfter": "19979000000000000",
+      "senderDelta": "0",
+      "quotaBefore": "10000000000000000",
+      "quotaAfter": "9465230000000000",
+      "quotaDelta": "534770000000000",
+      "watched": [],
+      "checks": [
+        {
+          "name": "verdict is SPONSORED_SUCCESS",
+          "ok": true
+        },
+        {
+          "name": "quota charged exactly gasLimit x maxFeePerGas",
+          "ok": true
+        }
+      ],
+      "pass": true
+    }
+  ]
+}

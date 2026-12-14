@@ -1,0 +1,34 @@
+[
+  {
+    "hash": "0xc075dda14c6437343f1cb8de770275b967878c83e39516710de9e356ec3a101f",
+    "block": "34645498",
+    "type": "0x53",
+    "status": 0,
+    "sender": "0x815db2CB448211d020FFBBdca22deD22354fF2C5",
+    "declaredPayer": "0xfa219F1493D5ee63cEbC266327E40F0A299D431B",
+    "receiptPayerField": "0xfa219F1493D5ee63cEbC266327E40F0A299D431B",
+    "to": "0x8C8bd92385A2945b1C9Dc3e6E33b4b24E09c0983",
+    "value": "0",
+    "gasLimit": "150000",
+    "gasUsed": "34233",
+    "effectiveGasPrice": "1000000000",
+    "fee": "34233000000000",
+    "maxReservation": "1500000000000000",
+    "senderBalanceBefore": "19951601000000000",
+    "senderBalanceAfter": "19951601000000000",
+    "senderDelta": "0",
+    "vaultBefore": "409991744568000000000",
+    "vaultAfter": "409991710335000000000",
+    "vaultDelta": "-34233000000000",
+    "otherTxsSamePayerInBlock": [],
+    "senderNoise": false,
+    "payerLogCount": 1,
+    "verdict": "SPONSORED_APP_REVERT",
+    "paidBy": "payer",
+    "evidence": [
+      "sender balance delta 0.0 PHRS (sender-paid would be -0.000034233, payer-paid would be 0.0)",
+      "payer vault delta -0.000034233 PHRS",
+      "1 log(s) emitted by the payer (authorization accepted)"
+    ]
+  }
+]
